@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 32" width="64" height="32">
+  <defs><g id="wave" fill="#1d1c1a" stroke="#eee4c7" stroke-width="1">
+    <circle r="31"/><circle r="26"/><circle r="21"/><circle r="16"/><circle r="11"/><circle r="6"/><circle r="1"/>
+  </g></defs>
+  <use href="#wave" x="0" y="16"/><use href="#wave" x="64" y="16"/>
+  <use href="#wave" x="32" y="32"/><use href="#wave" x="0" y="48"/><use href="#wave" x="64" y="48"/>
+</svg>

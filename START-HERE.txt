@@ -1,0 +1,11 @@
+SHINJUKU YAKITORI & GUNG THE PALACE
+
+1. Extract the entire ZIP.
+2. Double-click index.html in this folder to see the guest site.
+3. Keep Preview and Source beside index.html. They share the photos, video and printed menu.
+
+The Source folder contains the full editable project, including the admin panel. See Source/README.md for local setup and Source/SOURCES.md for restaurant content and sample menu details.
+
+To create a separate static build after editing, run npm ci and then node scripts/guest-preview.mjs inside Source. The new static copy will be in outputs/guest-preview.
+
+The guest preview uses sample data. Review every price and dietary option with the restaurant before going live. A booking or order still needs the guest to send the message and the restaurant to confirm it.
